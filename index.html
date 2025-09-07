@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seni Kendime Sakladım</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0c0a09; /* Koyu arka plan */
+            color: #d1d5db; /* Açık metin rengi */
+            overflow-x: hidden;
+        }
+
+        .gradient-bg {
+            background: radial-gradient(circle at 10% 20%, #29323c 0%, #0d0d0d 90%);
+        }
+
+        .hover-effect:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .video-container {
+            position: relative;
+            width: 100%;
+            height: 0;
+            padding-bottom: 56.25%; /* 16:9 en boy oranı */
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border-radius: 1rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-300">
+
+    <!-- Ana Konteyner -->
+    <div class="min-h-screen flex flex-col justify-center items-center py-16 px-4 sm:px-6 lg:px-8 gradient-bg">
+
+        <!-- Başlık Bölümü -->
+        <header class="text-center mb-16 max-w-4xl">
+            <h1 class="text-5xl md:text-6xl font-bold text-gray-50 mb-4 tracking-tight">
+                SENİ KENDİME SAKLADIM
+            </h1>
+            <p class="text-lg md:text-xl text-gray-400">
+                Aşk, Romantik Gerilim, Aile Dramı, Gizem
+            </p>
+            <p class="text-lg md:text-xl text-gray-100 font-bold mt-2">
+                DİKEY PLATFORM DİZİ PROJESİ
+            </p>
+        </header>
+        
+        <!-- Video Yer Tutucu -->
+        <section class="rounded-3xl overflow-hidden shadow-2xl hover-effect transition-all duration-300 transform bg-gray-800 p-2 mb-16 w-full max-w-7xl mx-auto">
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/r6CD4Xkq-Kg?si=lFYLgQLA6OwTBxRN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <!-- İçerik Bölümü -->
+        <main class="w-full max-w-7xl mx-auto space-y-24">
+
+            <!-- LOGLINE ve Kısa Sinopsis -->
+            <section class="grid md:grid-cols-1 gap-12 lg:gap-16">
+                <div class="bg-gray-800 rounded-3xl p-8 shadow-lg hover-effect transition-all duration-300 transform">
+                    <h2 class="text-3xl font-semibold text-gray-100 mb-4">Logline</h2>
+                    <p class="text-gray-400 leading-relaxed">
+                        Babasının gizemli kayboluşunu ve ardındaki sırrı çözmek için İstanbul’a gelen idealist ve tuttuğunu koparan bir genç kız olan Ebru, kendisini zehirli bir zenginlik, yasak aşklar ve ölümcül sırlarla örülü bir ailenin tehlikeli dünyasının ortasında bulur. Kardeş olduklarını henüz bilmeyen Boran ve Ateş arasında kalacağı aşkı, babasının kayboluşunun ardındaki karanlık sırlarla çakışır.
+                    </p>
+                </div>
+                <div class="bg-gray-800 rounded-3xl p-8 shadow-lg hover-effect transition-all duration-300 transform">
+                    <h2 class="text-3xl font-semibold text-gray-100 mb-4">Kısa Sinopsis</h2>
+                    <p class="text-gray-400 leading-relaxed">
+                        EBRU, otoriter bir ahlak anlayışıyla büyütülmüş, babası İlker Bey'in izinden gitmeye ant içmiş genç bir ressam adayıdır. Babasının iş için gittiği İstanbul'da esrarengiz bir şekilde ortadan kaybolması, onu tek dayanağı olan Seferihisar’da ki küçük kasaba hayatından koparıp, İstanbul’a hiç bilmediği bir dünyanın, NİLAY HANIM'ın görkemli ve sırlarla dolu konağının kapısına getirir.
+                        Bu konak, dışarıdan bakıldığında parıltılı bir maskenin ardında kalan ama yakınlaştıkça yalanlar, şehvet ve karanlık entrikalarla yaşayan insanları saklar. Ebru, kapıdan adımını atar atmaz kendini iki erkek arasında bir çekim alanında bulur: Ailenin zehirli çekicilikteki, kurallar tanımayan ve onu sahiplenmek isteyen oğlu ATEŞ ile ailenin avukatı, adalet ve sadakatin timsali, gizemli BORAN.
+                        Ancak Nilay Hanım, misafirperverlik maskesinin ardında, Ebru'yu kontrol altında tutmak için babasının kayboluşuyla ilgili planladığı yalanlarla dolu bir ağ örmüştür. Gerçekte, İlker Bey, Nilay'ın geçmişten gelen obsesif aşkının, finansal kurtuluşunun ve bir anlık şiddetin kurbanıdır; konakta bilinmeyen bir yerde tutsaktır.
+                        Ebru, babasının izini sürmeye çalıştıkça, ailenin diğer üyeleriyle de mücadele etmek zorunda kalır: Ateş'in, ondan bir çocuk sahibi olduğunu iddia eden takıntılı eski sevgilisi CEMRE; sınırsız bir öfke ve bağımlılıkla boğuşan, Ebru'yu bir kurtarıcı olarak gören kız kardeş ARZU; ve Ebru'ya karşı hastalıklı bir takıntı besleyen evin hizmetçisinin oğlu HASAN.
+                        İçine düştüğü bu labirentte Ebru'nun tek rehberi, ona karşı hisleri giderek derinleşen Boran'dır. Ancak Boran'ın bu aileyle olan bağı, sadece bir vefa borcu değil, kan bağıdır. Boran, aslında Ateş'in öz kardeşidir ve ailenin en büyük sırrıdır. Ateş'in hayatını kurtarmak için dünyaya getirilmiş bir "kurban"dır. Ateş ve Boran bu bağdan haberi olmadan yıllardır düşman gibi yaşamaktadır.
+                        Ebru aşkıyla, iki kardeş arasında kalırken, bir yandan da babasını kurtarmak için Nilay'ın ördüğü ağı parçalamak zorundadır. Her adımı onu büyülü bir aşkın dünyasına, daha derin bir ihanete ve daha büyük bir tehlikeye sürükler. Babasını bulmak, sevdiği adamı ve belki de kendi masumiyetini feda etmek zorunda kalacağını bilmeden, gerçek aşka adım adım ilerler.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Projenin Dikkat Çekici Unsurları -->
+            <section class="bg-gray-800 rounded-3xl p-8 shadow-lg hover-effect transition-all duration-300 transform">
+                <h2 class="text-3xl font-semibold text-gray-100 mb-6 text-center">Projenin Dikkat Çekici Unsurları</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Aşk Üçgeni -->
+                    <div class="bg-gray-900 rounded-xl p-6 shadow-md">
+                        <h3 class="text-xl font-semibold text-gray-200 mb-2">Aşk Üçgeni</h3>
+                        <p class="text-gray-400">İki aşk arasında kalan güçlü, genç kadın kahraman.</p>
+                    </div>
+                    <!-- Şok Edici Twist'ler -->
+                    <div class="bg-gray-900 rounded-xl p-6 shadow-md">
+                        <h3 class="text-xl font-semibold text-gray-200 mb-2">Şok Edici Twist'ler</h3>
+                        <p class="text-gray-400">Her bölüm sonunu merakla bekletecek sırlar ve iyiler/kötüler arasında sürekli yer değiştiren karakterler (Boran'ın gerçek kimliği, İlker Bey'in akıbeti).</p>
+                    </div>
+                    <!-- Zengin Görsel Temalar -->
+                    <div class="bg-gray-900 rounded-xl p-6 shadow-md">
+                        <h3 class="text-xl font-semibold text-gray-200 mb-2">Zengin Görsel Temalar</h3>
+                        <p class="text-gray-400">Lüks hayatlar ile altındaki karanlık tezatlık. Yapay Zeka ile tarafımızdan geliştirilecek Ultra Gerçek sahne tasarımları.</p>
+                    </div>
+                    <!-- Güçlü Karakter Arkları -->
+                    <div class="bg-gray-900 rounded-xl p-6 shadow-md">
+                        <h3 class="text-xl font-semibold text-gray-200 mb-2">Güçlü Karakter Arkları</h3>
+                        <p class="text-gray-400">Ebru'nun saflıktan güce evrimi; Ateş'in değişim mücadelesi; Boran'ın kimlik krizi.</p>
+                    </div>
+                    <!-- Dikey Platform Uyumu -->
+                    <div class="bg-gray-900 rounded-xl p-6 shadow-md">
+                        <h3 class="text-xl font-semibold text-gray-200 mb-2">Dikey Platform Uyumu</h3>
+                        <p class="text-gray-400">Yoğun duygusal anlar, kısa ve çarpıcı sahneler, sürekli artan gerilim ve sosyal medyada paylaşılabilir #moment'lar</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Proje Tasarım ve Görseller -->
+            <section class="bg-gray-800 rounded-3xl p-8 shadow-lg hover-effect transition-all duration-300 transform">
+                <h2 class="text-3xl font-semibold text-gray-100 mb-4">Proje Tasarımı ve Görseller</h2>
+                <ul class="list-disc list-inside space-y-2 text-gray-400 leading-relaxed">
+                    <li>Sema TENSİ & Şebnem İLKER</li>
+                </ul>
+            </section>
+
+        </main>
+
+        <!-- Alt Bilgi (Footer) -->
+        <footer class="mt-24 text-center text-gray-200 text-sm">
+            <p>&copy; 2025 Tüm Hakları Saklıdır.</p>
+        </footer>
+    </div>
+</body>
+</html>
